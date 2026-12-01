@@ -16,6 +16,7 @@ public class BudgetDetails {
     private BigDecimal amount;
     private Boolean isActive;
     private String recurrence;
+    private String type;
     private String createdAt;
     private String updatedAt;
 }

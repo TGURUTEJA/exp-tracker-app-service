@@ -40,4 +40,7 @@ public class BudgetRequest {
 
     @Size(max = 20)
     private String recurrence;
+
+    @Size(max = 20)
+    private String type;
 }
