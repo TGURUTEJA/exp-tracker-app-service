@@ -22,6 +22,11 @@ import reactor.core.publisher.Mono;
 
 import java.util.List;
 
+/**
+ * @deprecated This controller is deprecated. Use the GraphQL API through exp-tracker-db-service instead.
+ * Migration path: Use BudgetQL queries/mutations via db-service GraphQL schema.
+ */
+@Deprecated
 @RestController
 @RequestMapping("/api/App/budget")
 @RequiredArgsConstructor

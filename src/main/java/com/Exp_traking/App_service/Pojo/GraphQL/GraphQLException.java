@@ -10,6 +10,7 @@ public class GraphQLException extends RuntimeException  {
     private String classification;
 
     public GraphQLException(String code, String message) {
+        super(message);
         this.code = code;
         this.classification = message;
     }

@@ -22,6 +22,11 @@ import org.springframework.web.server.ResponseStatusException;
 import org.springframework.web.server.ServerWebExchange;
 import reactor.core.publisher.Mono;
 
+/**
+ * @deprecated This controller is deprecated. Use the GraphQL API through exp-tracker-db-service instead.
+ * Migration path: Use CategoryQL queries/mutations via db-service GraphQL schema.
+ */
+@Deprecated
 @RestController
 @RequestMapping("/api/App/category")
 @RequiredArgsConstructor
